@@ -63,6 +63,7 @@ Body: List of competition IDs
 
 Response: 
 
+```
 [
     {
         "id": "some uuid",
@@ -80,4 +81,5 @@ Response:
     },
     ...
 ]
+```
 
