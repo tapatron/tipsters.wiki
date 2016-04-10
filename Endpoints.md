@@ -1,7 +1,7 @@
 prefix: /api/tipsters
 
-/countries?limit=3
-
+GET /countries?limit=3
+Response: 
 [
     {
         "id": "2729668e-c0b3-4478-bfdc-f2200ea0ad1e",
@@ -55,3 +55,27 @@ prefix: /api/tipsters
         "priority": 3
     }
 ]
+
+POST /matches
+Body: List of competition IDs
+
+Response: 
+
+[
+    {
+        "id": "some uuid",
+        "home": "Arsenal",
+        "away": "Chelsea",
+        "home_score": null,
+        "away_score": null,
+        "date": "2016-04-10T20:25:06.819",
+        "competition_id": "some uuid",
+        "odds": {
+            "home": 1.7,
+            "draw": 3.7,
+            "away": 2.7
+        }
+    },
+    ...
+]
+
