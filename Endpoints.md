@@ -2,6 +2,7 @@ prefix: /api/tipsters
 
 GET /countries?limit=3
 Response: 
+````
 [
     {
         "id": "2729668e-c0b3-4478-bfdc-f2200ea0ad1e",
@@ -55,6 +56,7 @@ Response:
         "priority": 3
     }
 ]
+```
 
 POST /matches
 Body: List of competition IDs
